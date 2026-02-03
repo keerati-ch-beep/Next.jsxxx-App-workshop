@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/7c92e96509cd355e.js"],""]
+3:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"EuEXEE1JXu3lePsaVY3uR","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"page-container","style":{"textAlign":"center"},"children":[["$","h1",null,{"style":{"fontSize":"4rem","marginBottom":"20px"},"children":["สวัสดี, ผมชื่อ ",["$","span",null,{"style":{"color":"var(--accent)"},"children":"กีรติ"}]]}],["$","p",null,{"style":{"fontSize":"1.5rem","color":"var(--text-secondary)","maxWidth":"600px","margin":"0 auto"},"children":"ผมเป็น Full Stack Developer ที่หลงใหลในการสร้างเว็บไซต์ที่สวยงามและใช้งานง่าย"}],["$","div",null,{"style":{"marginTop":"30px"},"children":["$","$L2",null,{"href":"/projects","className":"btn","children":"ดูผลงานของผม"}]}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
